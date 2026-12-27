@@ -1,53 +1,52 @@
 <!DOCTYPE html>
-<html>
-<head profile="http://www.w3.org/2005/10/profile">
-<link rel="icon" 
-      type="image/png" 
-      href="../img/favicon.webp">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Prasannaa</title>
-<link rel="stylesheet" href="../css/stylesheet.css">
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>uvSee - Open Source UV Index Meter - Prasannaa Kumar D</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="uvSee is a handheld UV Index meter.">
+  <meta name="theme-color" content="#ffffff">
+  <meta property="og:title" content="uvSee - Open Source UV Index Meter - Prasannaa Kumar D">
+  <meta property="og:description" content="uvSee is a handheld UV Index meter.">
+  <meta property="og:image" content="https://prasannaa.in/img/web/prasannaa.webp">
+  <link rel="icon" type="image/svg+xml" href="../img/favicon.svg">
+  <link rel="preload" href="../fonts/geologica.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../css/stylesheet.css">
 </head>
 <body>
-
-    <div id="nav-placeholder"></div>
-    <script src="../js/nav-loader.js"></script>
-
-<div class="main">
-    <h2>uvSee - Open Source UV Index Meter</h2>
-    
-    <img src="projects/uvSee1.png" alt="Blog Image" style="width:40%; height:auto;">
-
-    <p>	uvSee is a handheld UV Index meter. The UV index is a measure of the level of solar UV radiation 
-    reaching the Earth’s surface. It is an educational tool developed by the World Health Organization (WHO) 
-    to raise public awareness of the risks of overexposure to UV in sunlight. Overexposure to solar UV radiation 
-    can increase your risk of developing skin cancer and eye disorders. The UV index ranges from 1 and 11+ and alerts 
-    people about the need to adopt sun-protective measures.</p>
-
-    <p>	The higher the UV index, the greater the possibility is for sun damage to your skin and eyes and the less time 
-    it takes for harm to occur. At a UV index level of 3 and above there is a need to use sun protection. Even when the 
-    UV index is lower than 3 you should use sun protection if you are out in the sun for more than an hour.</p>
-    
-    <img src="projects/uvSee2.png" alt="Blog Image" style="width:40%; height:auto;">
-
-    <p>In this project, I interfaced an UV Sensor ML8511 with ESP32 for measuring Ultra Violet Light Intensity in 
-    mW/cm^2. UV Radiation or Ultraviolet light radiation occurs from 10nm to 400nm wavelength in the electromagnetic spectrum. 
-    So to get effective output by UV light the GY/ML8511 sensor from lapis semiconductor helps a lot. The ML8511 UV sensor detects 
-    280nm – 390nm light in a better way, this wavelength is categorized as part of the UVB-burning rays spectrum and most of the 
-    UVA-tanning rays spectrum. I purchase this sensor from Sparkfun. You can find this sensor in most stores like Rhydolabz, 
-    Tanotis & Thingbits.</p>
-
-    <p>The ML8511 sensor is very easy to use. It outputs an analog voltage that is linearly related to the measured UV intensity 
-    (mW/cm2). If your microcontroller can do an analog to voltage conversion, you can detect UV. It has Low supply current of 
-    300uA and a low standby current of 0.1A. It comes with Small and thin surface-mount package 
-    (4.0mm x 3.7mm x 0.73mm(0.16″ x 0.15″ x 0.03″), 12-pin ceramic QFN).</p>
-
-    <p>	The processed data is then shared to an android app using Bluetooth (Classic mode) in the ESP32 module. You can use any 
-    ESP32 module. But see to it that the pin configuration is as defined in the code.</p>
-
-    <p>You can find the source code and the android app (apk file) in my GitHub repository. Click here to access the source code.</p>
-
-</div>
-
+  <a class="skip" href="#main">Skip to content</a>
+  <nav class="nav" aria-label="Main">
+    <a href="../index.html">About</a>
+    <a href="../blog.html" aria-current="page">My Work</a>
+    <a href="../resume.html">Resume</a>
+  </nav>
+  <main id="main" class="wrap post">
+    <h1>uvSee - Open Source UV Index Meter</h1>
+    <time>April 2021</time>
+    <div class="post-body">
+      <button type="button" class="zoom" data-zoom aria-label="Enlarge: uvSee logo above the UV index scale from 1 to 11+"><span class="tile cut"><img src="../img/web/uvsee1.webp" width="1500" height="783" alt="uvSee logo above the UV index scale from 1 to 11+" class="cut"></span></button>
+      <div class="words">
+        <p>uvSee is a handheld UV Index meter. The UV index is a measure of the level of solar UV radiation reaching the Earth’s surface. It is an educational tool developed by the World Health Organization (WHO) to raise public awareness of the risks of overexposure to UV in sunlight. Overexposure to solar UV radiation can increase your risk of developing skin cancer and eye disorders. The UV index ranges from 1 and 11+ and alerts people about the need to adopt sun-protective measures.</p>
+        <p>The higher the UV index, the greater the possibility is for sun damage to your skin and eyes and the less time it takes for harm to occur. At a UV index level of 3 and above there is a need to use sun protection. Even when the UV index is lower than 3 you should use sun protection if you are out in the sun for more than an hour.</p>
+      </div>
+      <button type="button" class="zoom" data-zoom aria-label="Enlarge: ML8511 UV sensor breakout board"><span class="tile cut"><img src="../img/web/uvsee2.webp" width="1075" height="812" alt="ML8511 UV sensor breakout board" class="cut" loading="lazy"></span></button>
+      <div class="words">
+        <p>In this project, I interfaced an UV Sensor ML8511 with ESP32 for measuring Ultra Violet Light Intensity in mW/cm^2. UV Radiation or Ultraviolet light radiation occurs from 10nm to 400nm wavelength in the electromagnetic spectrum. So to get effective output by UV light the GY/ML8511 sensor from lapis semiconductor helps a lot. The ML8511 UV sensor detects 280nm – 390nm light in a better way, this wavelength is categorized as part of the UVB-burning rays spectrum and most of the UVA-tanning rays spectrum. I purchase this sensor from Sparkfun. You can find this sensor in most stores like Rhydolabz, Tanotis &amp; Thingbits.</p>
+        <p>The ML8511 sensor is very easy to use. It outputs an analog voltage that is linearly related to the measured UV intensity (mW/cm2). If your microcontroller can do an analog to voltage conversion, you can detect UV. It has Low supply current of 300uA and a low standby current of 0.1A. It comes with Small and thin surface-mount package (4.0mm x 3.7mm x 0.73mm(0.16″ x 0.15″ x 0.03″), 12-pin ceramic QFN).</p>
+        <p>The processed data is then shared to an android app using Bluetooth (Classic mode) in the ESP32 module. You can use any ESP32 module. But see to it that the pin configuration is as defined in the code.</p>
+        <p>You can find the source code and the android app (apk file) in my GitHub repository. Click here to access the source code.</p>
+      </div>
+    </div>
+    <div class="next">
+      <a href="../blog.html">Back to My Work</a>
+    </div>
+  </main>
+  <footer>
+    <span>Prasannaa Kumar D, IIT Delhi</span>
+    <a href="https://www.linkedin.com/in/prasannaa-kumar-d-9ab2a1202/" target="_blank" rel="noopener">LinkedIn</a>
+    <a href="https://github.com/prasannaad" target="_blank" rel="noopener">GitHub</a>
+    <a href="https://www.hackster.io/prasannaa-kumar" target="_blank" rel="noopener">Hackster</a>
+  </footer>
+  <script src="../js/site.js"></script>
 </body>
-</html> 
+</html>

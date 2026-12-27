@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>DIY Smart Air Purifier - Prasannaa Kumar D</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="An open source air purifier with a HEPA filter, a PM2.5 sensor and a fan that speeds up when the air gets worse.">
+  <meta name="theme-color" content="#ffffff">
+  <meta property="og:title" content="DIY Smart Air Purifier - Prasannaa Kumar D">
+  <meta property="og:description" content="An open source air purifier with a HEPA filter, a PM2.5 sensor and a fan that speeds up when the air gets worse.">
+  <meta property="og:image" content="https://prasannaa.in/img/web/prasannaa.webp">
+  <link rel="icon" type="image/svg+xml" href="../img/favicon.svg">
+  <link rel="preload" href="../fonts/geologica.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../css/stylesheet.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <nav class="nav" aria-label="Main">
+    <a href="../index.html">About</a>
+    <a href="../blog.html" aria-current="page">My Work</a>
+    <a href="../resume.html">Resume</a>
+  </nav>
+  <main id="main" class="wrap post">
+    <h1>DIY Smart Air Purifier</h1>
+    <time>September 2025</time>
+    <div class="post-body">
+      <button type="button" class="zoom" data-zoom aria-label="Enlarge the graphical abstract"><span class="tile"><picture><source media="(max-width: 600px)" srcset="../img/abstracts/purifier-icon.svg"><img src="../img/abstracts/purifier.svg" width="1600" height="830" alt="Graphical abstract: dusty air goes in through the HEPA filter and clean air comes out of the top. Fan power is 39% up to 30 micrograms of PM2.5, 78% up to 100 and full above that" class="cut art"></picture></span></button>
+      <div class="words">
+        <p>At heart, an air purifier is a simple machine: a fan moves air through a filter. We wanted one that people could build, repair and change for themselves. So Gulshan Kumar, Deepanshu Verma and I designed our own and gave the design away.</p>
+      </div>
+      <div class="words">
+        <h2>A filter, a fan and a sensor</h2>
+        <p>The filter is a standard HEPA replacement made for the Mi air purifier, so it’s easy to buy and easy to change. A 12 V fan sits on top and moves the air through it. A Sensirion SEN50 sensor measures the PM2.5 in the room, and an Arduino Nano uses that reading to decide how hard the fan should work.</p>
+      </div>
+      <div class="words">
+        <h2>It works as hard as it needs to</h2>
+        <p>When PM2.5 is at 30 µg/m³ or below, the fan runs at about 40% power. Between 30 and 100 it goes up to nearly 80%, and above 100 it runs flat out. There’s no point using full power on air that’s already clean.</p>
+        <p>A small screen shows the PM2.5 level and the fan speed. It also has a face that smiles when the air is good and frowns as it gets worse. Above 250 µg/m³, the face puts on a mask.</p>
+      </div>
+      <button type="button" class="zoom" data-zoom aria-label="Enlarge: The three printed parts: top cover, middle plate with electronics, and filter mount"><span class="tile cut"><img src="../img/web/purifier-parts.webp" width="1130" height="1500" alt="The three printed parts: top cover, middle plate with electronics, and filter mount" class="cut" loading="lazy"></span></button>
+      <div class="words">
+        <h2>Three printed parts</h2>
+        <p>The body is three 3D-printed pieces. The bottom one holds the filter, the middle one holds the fan and electronics, and the top one is the cover, with a slot for the screen.</p>
+        <p>We left room for choices. The design fits two screen sizes and either a plain or a speed-controlled fan. If you also want temperature, humidity and gas readings, the SEN54 and SEN55 sensors fit in the same place.</p>
+      </div>
+      <button type="button" class="zoom" data-zoom aria-label="Enlarge: The middle plate with the PM2.5 sensor and the fan driver in place"><span class="tile cut"><img src="../img/web/purifier-inside.webp" width="1500" height="1175" alt="The middle plate with the PM2.5 sensor and the fan driver in place" class="cut" loading="lazy"></span></button>
+      <div class="words">
+        <h2>Open for anyone to build</h2>
+        <p>The purifier is certified open source hardware. The Open Source Hardware Association lists it as <a href="https://certification.oshwa.org/in000075.html" target="_blank" rel="noopener">IN000075</a>, and the hardware is under the CERN Open Hardware Licence. You can build it, change it and share it, as long as the versions you share stay open too.</p>
+        <p>The 3D models, circuit diagrams, code and assembly steps are all <a href="https://github.com/gulshanera/DIY-Air-Purifier" target="_blank" rel="noopener">on GitHub</a>.</p>
+      </div>
+    </div>
+    <div class="next">
+      <a href="./facemask.html"><span>Previous project</span>Face Shield for Frontline Workers</a>
+      <a href="./kareri.html"><span>Next project</span>Particulate Matter (PM2.5) Levels in Kareri Lake</a>
+    </div>
+  </main>
+  <footer>
+    <span>Prasannaa Kumar D, IIT Delhi</span>
+    <a href="https://www.linkedin.com/in/prasannaa-kumar-d-9ab2a1202/" target="_blank" rel="noopener">LinkedIn</a>
+    <a href="https://github.com/prasannaad" target="_blank" rel="noopener">GitHub</a>
+    <a href="https://www.hackster.io/prasannaa-kumar" target="_blank" rel="noopener">Hackster</a>
+  </footer>
+  <script src="../js/site.js"></script>
+</body>
+</html>

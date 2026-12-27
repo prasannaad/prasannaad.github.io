@@ -1,47 +1,62 @@
 <!DOCTYPE html>
-<html>
-<head profile="http://www.w3.org/2005/10/profile">
-<link rel="icon" 
-      type="image/png" 
-      href="../img/favicon.webp">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Prasannaa</title>
-<link rel="stylesheet" href="../css/stylesheet.css">
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>A Laser Guided Swimming Lane Aid - Prasannaa Kumar D</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A wearable that buzzes when a swimmer with a visual impairment drifts towards the edge of the lane, using two red line lasers.">
+  <meta name="theme-color" content="#ffffff">
+  <meta property="og:title" content="A Laser Guided Swimming Lane Aid - Prasannaa Kumar D">
+  <meta property="og:description" content="A wearable that buzzes when a swimmer with a visual impairment drifts towards the edge of the lane, using two red line lasers.">
+  <meta property="og:image" content="https://prasannaa.in/img/web/prasannaa.webp">
+  <link rel="icon" type="image/svg+xml" href="../img/favicon.svg">
+  <link rel="preload" href="../fonts/geologica.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../css/stylesheet.css">
 </head>
 <body>
-
-    <div id="nav-placeholder"></div>
-    <script src="../js/nav-loader.js"></script>
-
-<div class="main">
-    <h2>A Laser Guided Swimming Lane Aid</h2>
-    
-    <img src="projects/laneaid.gif" alt="Blog Image" style="width:40%; height:auto;">
-
-    <p>People with visual impairments can face difficulties staying within their designated lanes in a swimming pool for several reasons:</p>
-    <p>1. Lack of Visual Cues: Swimming lanes are typically separated by visible lane ropes or markers on the pool floor. People with visual impairments cannot rely on these visual cues to stay in their lanes.</p>
-    <p>2. Spatial Awareness: Swimming requires a good sense of spatial awareness to stay within the confines of a lane. Visual cues help sighted swimmers maintain their orientation, but individuals with visual impairments must rely on other senses and strategies.</p>
-    <p>3. Navigational Challenges: In addition to staying within a lane, swimmers with visual impairments need to navigate the pool safely to avoid collisions with lane ropes, other swimmers, or pool walls.</p>
-    <p>4. Orientation: Swimming in a straight line can be challenging when a swimmer cannot see their surroundings. Without visual references, it's easy to veer off course and move toward the center or sides of the pool.</p>
-
-    <img src="projects/laneaid.png" alt="Blog Image" style="width:40%; height:auto;">
-
-    <p>Developing a laser sheet-based guidance system for swimmers with visual impairments to remain within their lanes holds great 
-    potential. This innovative system can offer either haptic or auditory cues to assist swimmers in maintaining their orientation
-    while in the pool. The setup requires the installation of two line lasers (parallel beams) in the pool, emitting red laser light 
-    within the 650nm to 668nm wavelength range. To make this system work, swimmers will wear two specialized devices equipped with 
-    photodiodes, a fresnel lens, and a basic microcontroller unit (MCU) capable of providing haptic feedback. Here's how it functions: 
-    As the swimmer approaches the laser line or sheet, the fresnel lens focuses the laser light onto the photodiode. A plastic color 
-    filter ensures that the photodiode only reacts to the laser light of a specific wavelength. When the photodiode detects this light, 
-    the wearable device immediately delivers haptic feedback to the swimmer, serving as a tactile indicator to help them stay within 
-    their lane effectively. This technology represents an exciting innovation that can significantly enhance the swimming experience 
-    for individuals with visual impairments, offering them a reliable means of maintaining their course and orientation in the pool.</p>
-    
-    <p>A brief explanation of the project is available on my Hackster page. This project was part of Build2gether Inclusive Innovation 
-    Challenge organized by  ETH Zurich, Blues, Google, M5Stack, PCBWay &  Useful Sensors and was awarded runner-up. </p>
-    
-
-</div>
-
+  <a class="skip" href="#main">Skip to content</a>
+  <nav class="nav" aria-label="Main">
+    <a href="../index.html">About</a>
+    <a href="../blog.html" aria-current="page">My Work</a>
+    <a href="../resume.html">Resume</a>
+  </nav>
+  <main id="main" class="wrap post">
+    <h1>A Laser Guided Swimming Lane Aid</h1>
+    <time>March 2024</time>
+    <div class="post-body">
+      <button type="button" class="zoom" data-zoom aria-label="Enlarge the graphical abstract"><span class="tile"><picture><source media="(max-width: 600px)" srcset="../img/abstracts/laneaid-icon.svg"><img src="../img/abstracts/laneaid.svg" width="1600" height="860" alt="Graphical abstract: a swimmer drifts towards one of two red laser lines; the wearable focuses the red light onto a photodiode and buzzes, and the swimmer moves back to the middle" class="cut art"></picture></span></button>
+      <div class="words">
+        <p>Most swimmers stay in their lane without thinking about it. They follow the ropes on either side and the markings on the pool floor. Swimmers with visual impairments can’t rely on those, so it’s easy to veer off and run into the lane rope, the pool wall or another swimmer.</p>
+        <p>Saran Raj and I built a wearable that lets a swimmer feel the edge of the lane instead of having to see it.</p>
+      </div>
+      <div class="words">
+        <h2>A lane you can feel</h2>
+        <p>Two line lasers run along the pool, one on each side of the lane, and the swimmer wears two small devices. In the middle of the lane, nothing happens. Drift too close to a laser line and the wearable buzzes. That’s the cue to move back towards the middle.</p>
+        <p>Touch works well here because the swimmer doesn’t have to look for anything or listen out for anything. The signal is right there on the body.</p>
+      </div>
+      <button type="button" class="zoom" data-zoom aria-label="Enlarge: Wearable lane aid with its strap, 3D printed casing and Fresnel lens labelled"><span class="tile cut"><img src="../img/web/laneaid.webp" width="1500" height="803" alt="Wearable lane aid with its strap, 3D printed casing and Fresnel lens labelled" class="cut" loading="lazy"></span></button>
+      <div class="words">
+        <h2>Inside the wearable</h2>
+        <p>A Fresnel lens, taken from an ordinary PIR motion sensor, gathers the laser light and focuses it onto a photodiode. A colour filter in front of the photodiode lets the red laser through, at around 665 nm, and keeps most other light out. That way it responds to the laser and not to the pool lights.</p>
+        <p>The photodiode’s signal is tiny, so an amplifier boosts it before it reaches a XIAO ESP32S3 microcontroller. The microcontroller then runs the haptic motor. The electronics sit on a custom PCB inside a 3D-printed case with a Velcro strap.</p>
+      </div>
+      <div class="words">
+        <h2>Where it stands</h2>
+        <p>The project was a runner-up in the Build2gether Inclusive Innovation Challenge, organized by ETH Zurich, Blues, Google, M5Stack, PCBWay and Useful Sensors. <a href="https://www.seeedstudio.com/blog/2023/12/20/empowering-the-visually-impaired-xiao-esp32s3-sense-and-laser-navigation-innovations/" target="_blank" rel="noopener">Seeed Studio wrote about it</a> too.</p>
+        <p>It’s a working idea at the prototype stage. The next steps are to test it in a real pool, match the laser power to the size of the pool, and add a silicone cover for the wearable. More details, including the case files, are on <a href="https://www.hackster.io/prasannaa-kumar/a-laser-guided-swimming-lane-aid-d21bf0" target="_blank" rel="noopener">my Hackster page</a>.</p>
+      </div>
+    </div>
+    <div class="next">
+      <a href="./riskmonitor.html"><span>Previous project</span>Indoor IoT Infection Risk Monitor with Blues and Qubitro</a>
+      <a href="./geldoc.html"><span>Next project</span>Gel Doc</a>
+    </div>
+  </main>
+  <footer>
+    <span>Prasannaa Kumar D, IIT Delhi</span>
+    <a href="https://www.linkedin.com/in/prasannaa-kumar-d-9ab2a1202/" target="_blank" rel="noopener">LinkedIn</a>
+    <a href="https://github.com/prasannaad" target="_blank" rel="noopener">GitHub</a>
+    <a href="https://www.hackster.io/prasannaa-kumar" target="_blank" rel="noopener">Hackster</a>
+  </footer>
+  <script src="../js/site.js"></script>
 </body>
-</html> 
+</html>

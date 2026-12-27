@@ -1,45 +1,61 @@
 <!DOCTYPE html>
-<html>
-<head profile="http://www.w3.org/2005/10/profile">
-<link rel="icon" 
-      type="image/png" 
-      href="../img/favicon.webp">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Prasannaa</title>
-<link rel="stylesheet" href="../css/stylesheet.css">
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Indoor IoT Infection Risk Monitor with Blues and Qubitro - Prasannaa Kumar D</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A portable, solar powered CO2 monitor that sends readings over cellular, to show how well ventilated a room is.">
+  <meta name="theme-color" content="#ffffff">
+  <meta property="og:title" content="Indoor IoT Infection Risk Monitor with Blues and Qubitro - Prasannaa Kumar D">
+  <meta property="og:description" content="A portable, solar powered CO2 monitor that sends readings over cellular, to show how well ventilated a room is.">
+  <meta property="og:image" content="https://prasannaa.in/img/web/prasannaa.webp">
+  <link rel="icon" type="image/svg+xml" href="../img/favicon.svg">
+  <link rel="preload" href="../fonts/geologica.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../css/stylesheet.css">
 </head>
 <body>
-
-    <div id="nav-placeholder"></div>
-    <script src="../js/nav-loader.js"></script>
-
-<div class="main">
-    <h2>Indoor IoT Infection Risk Monitor with Blues and Qubitro</h2>
-    
-    <img src="projects/riskmonitor.png" alt="Blog Image" style="width:40%; height:auto;">
-
-    <p>Monitoring indoor CO2 levels is essential for infection risk management in enclosed environments, especially in 
-    the context of the COVID-19 pandemic and other infectious diseases. High CO2 levels are indicative of poor ventilation 
-    and overcrowded spaces, which contribute to the spread of respiratory infections. CO2 monitoring helps assess the 
-    effectiveness of ventilation systems. Adequate ventilation is crucial for diluting and removing airborne contaminants, 
-    including viruses, bacteria, and other pathogens. Monitoring CO2 levels can indicate if the ventilation is sufficient 
-    to maintain a healthy indoor environment.</p>
-
-    <p>Asymptomatic carriers of infectious diseases can unknowingly spread the virus. CO2 monitoring can help identify 
-    spaces where people might be at higher risk due to overcrowding or inadequate ventilation, allowing for targeted 
-    interventions to reduce the potential for transmission. Many health organizations, including the CDC and WHO, have 
-    recommended maintaining good indoor air quality and ventilation as part of infection control measures. Monitoring CO2 
-    levels can help organizations and building owners ensure compliance with these guidelines.</p>    
-
-    <img src="projects/riskmonitor1.png" alt="Blog Image" style="width:40%; height:auto;">
-
-    <p>We opted for a compact and a travel-friendly design for the device. The device comprises a solar panel, 
-    a battery, an STM32-based microcontroller, a CO2 sensor, a Blues cellular Notecard, and a Blues Notecarrier A. 
-    The Notecarrier is equipped with a built-in solar charger to recharge the battery. The device utilizes cellular 
-    networks to transmit data, including the coordinates, to the cloud.</p>
-
-
-</div>
-
+  <a class="skip" href="#main">Skip to content</a>
+  <nav class="nav" aria-label="Main">
+    <a href="../index.html">About</a>
+    <a href="../blog.html" aria-current="page">My Work</a>
+    <a href="../resume.html">Resume</a>
+  </nav>
+  <main id="main" class="wrap post">
+    <h1>Indoor IoT Infection Risk Monitor with Blues and Qubitro</h1>
+    <time>April 2024</time>
+    <div class="post-body">
+      <button type="button" class="zoom" data-zoom aria-label="Enlarge the graphical abstract"><span class="tile"><picture><source media="(max-width: 600px)" srcset="../img/abstracts/riskmonitor-icon.svg"><img src="../img/abstracts/riskmonitor.svg" width="1600" height="750" alt="Graphical abstract: CO2 builds up in a crowded room, a portable solar monitor measures it, and cellular data takes the readings to an online dashboard with a map and a chart" class="cut art"></picture></span></button>
+      <div class="words">
+        <p>You can’t see stale air. But everyone in a room breathes out CO2, so when the level climbs it usually means too many people, too little fresh air, or both. Those are the same conditions that help respiratory infections spread.</p>
+        <p>CO2 won’t tell you whether a virus is in the room. It does tell you how well the room is ventilated, and good ventilation is something both the CDC and WHO recommend for infection control. I wanted to know how the places I spend time in measure up, so I built a monitor I could carry with me.</p>
+      </div>
+      <div class="words">
+        <h2>Small enough to take along</h2>
+        <p>The monitor has a Sensirion SCD30 sensor that reads CO2, temperature and humidity, and an STM32 board that runs everything. A solar panel on the front charges the battery inside. The case is 3D printed, with a switch on the side and a hook on top, so it can hang wherever there’s a good spot.</p>
+      </div>
+      <button type="button" class="zoom" data-zoom aria-label="Enlarge: Monitor with its hook, switch, solar panel and CO2 sensor labelled"><span class="tile cut"><img src="../img/web/riskmonitor1.webp" width="1500" height="550" alt="Monitor with its hook, switch, solar panel and CO2 sensor labelled" class="cut" loading="lazy"></span></button>
+      <div class="words">
+        <h2>No WiFi needed</h2>
+        <p>A monitor that travels can’t depend on someone else’s router. This one uses a Blues Notecard to send its readings over the cellular network every few minutes, along with a rough location from the nearest cell towers.</p>
+        <p>The data goes to a Qubitro dashboard that shows the places I’ve been next to the CO2 level in each one. It can also send an alert by email, text or Slack when the level goes past the recommended limit.</p>
+      </div>
+      <div class="words">
+        <h2>What it showed me</h2>
+        <p>Some places had about twice the recommended CO2 level. That’s hard to tell just by walking in.</p>
+        <p>I showed it at the Blues stall at <a href="https://dev.blues.io/blog/maker-faire-hyderabad-recap/" target="_blank" rel="noopener">Maker Faire Hyderabad 2023</a>. The parts list, code and case files are on <a href="https://www.hackster.io/prasannaa-kumar/indoor-iot-infection-risk-monitor-with-blues-and-qubitro-10a33b" target="_blank" rel="noopener">my Hackster page</a> if you’d like to build one.</p>
+      </div>
+    </div>
+    <div class="next">
+      <a href="./lcsdevice.html"><span>Previous project</span>Design and Development of Low-Cost Particulate Matter Monitors</a>
+      <a href="./laneaid.html"><span>Next project</span>A Laser Guided Swimming Lane Aid</a>
+    </div>
+  </main>
+  <footer>
+    <span>Prasannaa Kumar D, IIT Delhi</span>
+    <a href="https://www.linkedin.com/in/prasannaa-kumar-d-9ab2a1202/" target="_blank" rel="noopener">LinkedIn</a>
+    <a href="https://github.com/prasannaad" target="_blank" rel="noopener">GitHub</a>
+    <a href="https://www.hackster.io/prasannaa-kumar" target="_blank" rel="noopener">Hackster</a>
+  </footer>
+  <script src="../js/site.js"></script>
 </body>
-</html> 
+</html>
