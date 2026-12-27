@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>openBC: A Black Carbon Monitor You Can Build - Prasannaa Kumar D</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="How we built a soot monitor for about 360 US dollars, and how it did next to a lab instrument in Delhi.">
+  <meta name="theme-color" content="#ffffff">
+  <meta property="og:title" content="openBC: A Black Carbon Monitor You Can Build - Prasannaa Kumar D">
+  <meta property="og:description" content="How we built a soot monitor for about 360 US dollars, and how it did next to a lab instrument in Delhi.">
+  <meta property="og:image" content="https://prasannaa.in/img/web/prasannaa.webp">
+  <link rel="icon" type="image/svg+xml" href="../img/favicon.svg">
+  <link rel="preload" href="../fonts/geologica.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../css/stylesheet.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <nav class="nav" aria-label="Main">
+    <a href="../index.html">About</a>
+    <a href="../blog.html" aria-current="page">My Work</a>
+    <a href="../resume.html">Resume</a>
+  </nav>
+  <main id="main" class="wrap post">
+    <h1>openBC: A Black Carbon Monitor You Can Build</h1>
+    <time>Ongoing</time>
+    <div class="post-body">
+      <button type="button" class="zoom" data-zoom aria-label="Enlarge the graphical abstract"><span class="tile"><picture><source media="(max-width: 600px)" srcset="../img/abstracts/openbc-icon.svg"><img src="../img/abstracts/openbc.png" width="1600" height="760" alt="Graphical abstract: soot from burning is drawn into openBC and lands on one side of a filter. An LED and a detector on each side of a wall compare the sooty side with the clean side. The darker the filter gets, the less light comes through" class="cut art"></picture></span></button>
+      <div class="words">
+        <p>Soot is easy to see on a wall above a stove or behind an old truck. Knowing how much of it is in the air you breathe is much harder. Scientists call it black carbon. It harms our health and it heats the planet, yet very few places keep track of it.</p>
+        <p>Price is a big reason. The instrument most labs rely on can cost as much as a car, often more. We wanted something a school, a small lab or a neighbourhood group could put together. openBC is what we came up with, and one costs about 360 US dollars.</p>
+      </div>
+      <div class="words">
+        <h2>Two spots, one filter</h2>
+        <p>Inside openBC there’s a small white filter with a wall down the middle. Air comes in on one side and leaves its soot there. Then it turns under the wall and goes out through the other side, which stays white.</p>
+        <p>Each side has its own infrared LED on top and its own light detector below. So we always have a sooty spot and a clean spot to compare. The faster the sooty one darkens, the more black carbon there is in the air.</p>
+      </div>
+      <div class="words">
+        <h2>Small signals, careful hardware</h2>
+        <p>In ten minutes the filter hardly changes, so everything around it has to hold still. We cut the sensor body out of aluminium and anodized it so less stray light bounces around. Soft 3D printed seals stop leaks. The electronics can pick out very tiny shifts in light.</p>
+        <p>Airflow matters just as much. The pump speeds up or slows down on its own to keep the flow where we set it. When the filter gets too dark to trust, openBC stops and puts a warning on its screen, and someone swaps in a new one.</p>
+      </div>
+      <div class="words">
+        <h2>Five weeks beside the real thing</h2>
+        <p>In September and October 2025 we ran openBC at IIT Delhi next to an AE33, the kind of instrument research stations use. Both breathed the same air through a shared pipe.</p>
+        <p>Once we corrected for the filter filling up, the two told nearly the same story. Both even caught soot climbing in mid October. The wind was coming from the northwest then, where satellites were picking up a lot of farm fires.</p>
+      </div>
+      <figure class="chart" data-chart="daily" data-label="Line chart of daily black carbon from openBC and the AE33, 12 September to 16 October 2025. The two lines stay close together and both climb in mid October. The full numbers are in the table below the chart.">
+        <h3>Day by day, openBC and the AE33 stay close</h3>
+        <p>Black carbon in µg/m³, averaged over each day in 2025</p>
+        <div class="key"><span class="obc">openBC</span><span class="ref">AE33</span></div>
+        <div class="plot" tabindex="0" role="group" aria-label="Daily chart. Use the left and right arrow keys to move through the days."></div>
+        <details><summary>See the numbers</summary><table><thead><tr><th>Day</th><th>openBC</th><th>AE33</th></tr></thead><tbody>
+<tr><td>12 Sep</td><td>5.9</td><td>5.4</td></tr>
+<tr><td>13 Sep</td><td>3.2</td><td>2.9</td></tr>
+<tr><td>14 Sep</td><td>3.9</td><td>4.3</td></tr>
+<tr><td>15 Sep</td><td>2.9</td><td>3.2</td></tr>
+<tr><td>16 Sep</td><td>3.9</td><td>3.7</td></tr>
+<tr><td>17 Sep</td><td>4.6</td><td>4.7</td></tr>
+<tr><td>18 Sep</td><td>4.6</td><td>4.9</td></tr>
+<tr><td>19 Sep</td><td>4.8</td><td>4.5</td></tr>
+<tr><td>20 Sep</td><td>3.6</td><td>4.0</td></tr>
+<tr><td>21 Sep</td><td>3.6</td><td>3.4</td></tr>
+<tr><td>22 Sep</td><td>3.1</td><td>3.4</td></tr>
+<tr><td>23 Sep</td><td>3.3</td><td>3.5</td></tr>
+<tr><td>24 Sep</td><td>3.3</td><td>3.5</td></tr>
+<tr><td>25 Sep</td><td>3.4</td><td>3.6</td></tr>
+<tr><td>26 Sep</td><td>3.9</td><td>4.4</td></tr>
+<tr><td>27 Sep</td><td>6.1</td><td>6.9</td></tr>
+<tr><td>28 Sep</td><td>5.4</td><td>4.9</td></tr>
+<tr><td>29 Sep</td><td>3.9</td><td>4.1</td></tr>
+<tr><td>30 Sep</td><td>5.0</td><td>4.8</td></tr>
+<tr><td>1 Oct</td><td>5.4</td><td>4.8</td></tr>
+<tr><td>2 Oct</td><td>3.8</td><td>3.6</td></tr>
+<tr><td>3 Oct</td><td>3.8</td><td>3.7</td></tr>
+<tr><td>4 Oct</td><td>No data</td><td>No data</td></tr>
+<tr><td>5 Oct</td><td>No data</td><td>No data</td></tr>
+<tr><td>6 Oct</td><td>3.4</td><td>3.3</td></tr>
+<tr><td>7 Oct</td><td>2.0</td><td>1.9</td></tr>
+<tr><td>8 Oct</td><td>3.2</td><td>3.3</td></tr>
+<tr><td>9 Oct</td><td>3.8</td><td>4.2</td></tr>
+<tr><td>10 Oct</td><td>5.4</td><td>5.8</td></tr>
+<tr><td>11 Oct</td><td>7.9</td><td>8.5</td></tr>
+<tr><td>12 Oct</td><td>5.8</td><td>6.6</td></tr>
+<tr><td>13 Oct</td><td>8.2</td><td>8.4</td></tr>
+<tr><td>14 Oct</td><td>8.6</td><td>9.5</td></tr>
+<tr><td>15 Oct</td><td>9.0</td><td>8.6</td></tr>
+<tr><td>16 Oct</td><td>13.9</td><td>12.7</td></tr>
+</tbody></table></details>
+      </figure>
+      <figure class="chart narrow">
+        <h3>Longer averages match better</h3>
+        <table><thead><tr><th scope="col">Averaged over</th><th scope="col">Match with AE33 (R²)</th><th scope="col">Typical gap (µg/m³)</th></tr></thead><tbody>
+          <tr><td>10 minutes</td><td>0.92</td><td>0.56</td></tr><tr><td>1 hour</td><td>0.94</td><td>0.47</td></tr><tr><td>1 day</td><td>0.96</td><td>0.34</td></tr>
+        </tbody></table>
+        <figcaption>An R² of 1 would be a perfect match.</figcaption>
+      </figure>
+      <div class="words">
+        <h2>How little soot can it sense?</h2>
+        <p>To find out, we fed openBC air with every particle filtered out and watched how much its readings still wandered. Anything smaller than that wandering is lost. With ten minutes of averaging it can pick up about 0.37 µg/m³. The cleanest day in our test was around 2.</p>
+      </div>
+      <figure class="chart narrow" data-chart="limit" data-label="Bar chart of the least black carbon openBC can detect: 2.88 at 1 minute, 0.61 at 5 minutes, 0.37 at 10 minutes, 0.17 at 30 minutes and 0.13 at 1 hour, in micrograms per cubic metre.">
+        <h3>Give it more time and it can sense less soot</h3>
+        <p>Least black carbon openBC can detect, in µg/m³. Shorter bars are better.</p>
+        <div class="plot"></div>
+        <details><summary>See the numbers</summary><table><thead><tr><th>Averaged over</th><th>Least it can detect</th></tr></thead><tbody><tr><td>1 minute</td><td>2.88</td></tr><tr><td>5 minutes</td><td>0.61</td></tr><tr><td>10 minutes</td><td>0.37</td></tr><tr><td>30 minutes</td><td>0.17</td></tr><tr><td>1 hour</td><td>0.13</td></tr></tbody></table></details>
+      </figure>
+      <div class="words">
+        <h2>What it can’t do yet</h2>
+        <p>openBC isn’t a replacement for a lab instrument. Minute by minute its readings jump around, so it’s best used with averages of ten minutes or longer. When the air is very dirty, its ten minute readings tend to come out a little low. And so far we’ve tested it in one place, in one season. More cities, more units and a longer run are what it needs next.</p>
+        <p>I also want to take it to the roadside, to see if it can pick out the few vehicles that smoke far more than the rest.</p>
+      </div>
+      <div class="words">
+        <h2>The people behind it</h2>
+        <p>I built openBC with Jay Dhariwal and Seshan Srirangarajan at IIT Delhi. D. Bavath and K. Saran Raj helped put the device together, Pavanan helped with the CAD, and Prof. Vikram Singh lent us time on the AE33. We’re getting a paper ready with the full details.</p>
+      </div>
+    </div>
+    <div class="next">
+      <a href="./facemask.html"><span>Previous project</span>Face Shield for Frontline Workers</a>
+      <a href="./airpurifier.html"><span>Next project</span>DIY Smart Air Purifier</a>
+    </div>
+  </main>
+  <footer>
+    <span>Prasannaa Kumar D, IIT Delhi</span>
+    <a href="https://www.linkedin.com/in/prasannaa-kumar-d-9ab2a1202/" target="_blank" rel="noopener">LinkedIn</a>
+    <a href="https://github.com/prasannaad" target="_blank" rel="noopener">GitHub</a>
+    <a href="https://www.hackster.io/prasannaa-kumar" target="_blank" rel="noopener">Hackster</a>
+  </footer>
+  <script src="../js/site.js"></script>
+<script src="../js/charts.js"></script>
+</body>
+</html>
