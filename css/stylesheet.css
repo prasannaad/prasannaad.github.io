@@ -117,7 +117,9 @@ main { display: block; }
 .card .tile { border-radius: 4px; }
 .card .tile img { aspect-ratio: 1; object-fit: cover; }
 .card .tile img.cut { object-fit: contain; }
-.card h3 { font-size: clamp(18px, 1.5vw, 21px); padding: 26px 4px 0 0; }
+.card .info { display: grid; gap: 8px; padding: 26px 4px 0 0; }
+.card h3 { font-size: clamp(18px, 1.5vw, 21px); }
+.card .sum { font-size: 15px; line-height: 1.5; color: var(--text); }
 .card time { position: absolute; top: 16px; right: 20px; font-size: 14px; color: var(--text); }
 
 /* Publications on the Resume page */
@@ -202,6 +204,7 @@ footer span { flex: 1 1 200px; padding: 8px 0; }
   .areas .tile img, .areas li:nth-child(n+4) .tile img { aspect-ratio: auto; }
   .card { grid-template-columns: minmax(0, 120px) minmax(0, 1fr); gap: 16px; padding: 14px; }
   .card h3 { font-size: 17px; }
+  .card .sum { font-size: 14px; }
   .item { grid-template-columns: minmax(0, 1fr); }
   .item button { justify-self: start; }
   /* too narrow for lanes: the same entries, stacked */
@@ -245,3 +248,6 @@ footer span { flex: 1 1 200px; padding: 8px 0; }
 .chart th, .chart td { padding: 10px 8px; border-bottom: 1px solid var(--line); font-weight: 400; }
 .chart details :is(th, td) { padding: 5px 8px; }
 .chart thead th { color: var(--accent); font-weight: 600; border-color: var(--ink); vertical-align: bottom; }
+
+/* Paper links on the resume page */
+.item .cite { margin-top: 8px; }
